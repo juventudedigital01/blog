@@ -1,0 +1,47 @@
+[
+  {
+    "url": "posts/competicao-robotica.html",
+    "title": "Escola participa da Etapa Estadual da Competição de Robótica 2025",
+    "subtitle": "Tecnologia, inovação e protagonismo estudantil em destaque",
+    "author": "Daniel Costa",
+    "date": "2025-10-30",
+    "coverImage": "assets/img/post-bg.jpg",
+    "tags": ["robótica", "STEAM", "competição"]
+  },
+  {
+    "url": "posts/formacao-oculos-vr.html",
+    "title": "Professores realizam formação para uso de Óculos VR",
+    "subtitle": "Realidade Virtual chega para transformar o aprendizado",
+    "author": "ECIT Francisco Ernesto do Rêgo",
+    "date": "2025-10-25",
+    "coverImage": "assets/img/post-bg.jpg",
+    "tags": ["tecnologia", "inovação", "VR"]
+  },
+  {
+    "url": "posts/eleicao-gremio-2025.html",
+    "title": "Eleição do Grêmio Estudantil 2025",
+    "subtitle": "Participação democrática e protagonismo juvenil",
+    "author": "ECIT Francisco Ernesto do Rêgo",
+    "date": "2025-10-20",
+    "coverImage": "assets/img/post-bg.jpg",
+    "tags": ["grêmio", "cidadania"]
+  },
+  {
+    "url": "posts/gincana-escolar-2025.html",
+    "title": "Gincana Escolar 2025",
+    "subtitle": "Espírito de equipe, solidariedade e diversão",
+    "author": "ECIT Francisco Ernesto do Rêgo",
+    "date": "2025-10-15",
+    "coverImage": "assets/img/post-bg.jpg",
+    "tags": ["gincana", "cultura", "esporte"]
+  },
+  {
+    "url": "posts/sebrae-neon-2025.html",
+    "title": "Participação no Sebrae NEON 2025",
+    "subtitle": "Empreendedorismo e inovação em destaque",
+    "author": "ECIT Francisco Ernesto do Rêgo",
+    "date": "2025-10-10",
+    "coverImage": "assets/img/post-bg.jpg",
+    "tags": ["empreendedorismo", "inovação"]
+  }
+]
